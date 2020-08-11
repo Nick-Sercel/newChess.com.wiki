@@ -1,1 +1,12 @@
-Some Things to do
+# MVP List
+## 1. Hosting on Heroku (04/03/2018)
+## 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+Users can sign up, sign in, log out
+
+Users can use a demo login to try the site
+
+Users can't use certain features without logging in
+
+
+
+## 7. Production README (04/13/2018, 0.5 days)
