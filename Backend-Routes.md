@@ -13,8 +13,8 @@
 * `POST /api/users/:user_id` - send friend request to :user_id
 * `DELETE /api/chirps/:user_id` - unfriend :user_id (destroys self from :user_id's friends list as well)
 ### `games`
-* `GET /api/games` 
-* ``
+* `POST /api/games` - create new game instance
+* `PATCH /api/games/:id` - update current game state
 ### `goals`
 * `GET /api/goals` - returns relevant goals (filtered by data/params)
 * `GET /api/goals/:id` - returns goal with :id
