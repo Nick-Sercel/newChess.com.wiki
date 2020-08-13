@@ -25,10 +25,26 @@
     },
     friends: {
       1: {
-        id: 1
-        
+        id: 1,
+        central_user_id: 1,
+        foreign_user_id: 2,
+      },
+      2: {
+        id: 2,
+        central_user_id: 2,
+        foreign_user_id: 5,
+      },
+      3: {
+        id: 3,
+        central_user_id: 5, 
+        foreign_user_id: 1
       }
     },
+    goals: {
+      1: {
+        
+      }
+    }
   },
   ui: {
     loading: true/false
