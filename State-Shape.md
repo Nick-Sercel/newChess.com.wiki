@@ -42,9 +42,21 @@
     },
     goals: {
       1: {
-        
+        id: 1,
+        title: 'My First Goal!',
+        body: 'Learn the rules of the game',
+        user_id: 1,
       }
-    }
+    },
+    games: {
+      1: {
+        id: 1,
+        central_user_id: 1,
+        foreign_user_id: 2,
+        winner_id: 1,
+        moves_list: 'e4 e5 Qh5 Nc6 Bc4 Nf6 Qxf7'
+      }
+    },
   },
   ui: {
     loading: true/false
