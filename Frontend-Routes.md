@@ -1,7 +1,7 @@
 * `Root`
   * `App`
     * `NavBar`
-    * (main component goes here)
+    * (main component)
     * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer.
@@ -12,16 +12,18 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
-  * `ChirpIndex`
-    * `ChirpIndexItem`
+```javascript
+//* `/goals`
+//  * `GoalIndex`
+//    * `GoalIndexItem`
+```
 * `/users/:userId`
   * `ProfileComponent`
-  * `ChirpIndex`
-    * `ChirpIndexItem`
-* `/chirps/new`
-  * `ChirpForm`
-* `/chirps/:chirpId`
-  * `ChirpShow`
-* `/chirps/:chirpId/edit`
-  * `ChirpForm`
+  * `GoalIndex`
+    * `GoalIndexItem`
+* `/goals/new`
+  * `GoalForm`
+* `/goals/:goalId`
+  * `GoalShow`
+* `/goals/:goalsId/edit`
+  * `GoalForm`
