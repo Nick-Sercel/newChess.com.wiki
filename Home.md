@@ -1,3 +1,3 @@
 Welcome to the newChess.com wiki!
 
-[I'm an inline-style link with title](https://www.google.com)
+[MVP List](https://github.com/Jim-Heftypants/newChess.com/wiki/MVP-List)
