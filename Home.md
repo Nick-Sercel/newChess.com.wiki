@@ -7,3 +7,5 @@ Welcome to the newChess.com wiki!
 [State Shape](https://github.com/Jim-Heftypants/newChess.com/wiki/State-Shape)
 
 [Frontend Routes](https://github.com/Jim-Heftypants/newChess.com/wiki/Frontend-Routes)
+
+[Backend Routes](https://github.com/Jim-Heftypants/newChess.com/wiki/Backend-Routes)
