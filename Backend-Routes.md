@@ -4,6 +4,8 @@
 ### `users`
 * `GET /api/users` returns user info of friends/goals/games
 * `POST /api/users` sign up
+* `GET /api/users/games/:id` - returns game with :id of user
+* `GET /api/users/games` - returns all games of user
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
@@ -11,7 +13,7 @@
 * `POST /api/users/:user_id` - send friend request to :user_id
 * `DELETE /api/chirps/:user_id` - unfriend :user_id (destroys self from :user_id's friends list as well)
 ### `games`
-* ``
+* `GET /api/games` 
 * ``
 ### `goals`
 * `GET /api/goals` - returns relevant goals (filtered by data/params)
