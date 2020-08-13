@@ -23,6 +23,12 @@
         friendIds: [1, 2]
       }
     },
+    friends: {
+      1: {
+        id: 1
+        
+      }
+    },
   },
   ui: {
     loading: true/false
