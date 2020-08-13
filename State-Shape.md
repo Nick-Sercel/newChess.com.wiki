@@ -7,20 +7,26 @@
         username: "picklesofdeath",
         email: "pickles@gmail.com",
         elo: 420,
-        friendIds: [2, 5]
+        friendIds: [2, 5],
+        goalIds: [1],
+        gameIds: [1],
       },
       2: {
         id: 2,
         username: "Jim Zimbabawe",
         email: "zimbab@gmail.com",
         elo: 240,
-        friendIds: [1, 5]
+        friendIds: [1, 5],
+        goalIds: [],
+        gameIds: [1],
       },
       5: {
         username: "steevee",
         email: "ecksdee@gmail.com",
         elo: 630,
-        friendIds: [1, 2]
+        friendIds: [1, 2],
+        goalIds: [],
+        gameIds: [],
       }
     },
     friends: {
