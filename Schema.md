@@ -20,6 +20,7 @@
 | `id`              | integer       | null: false, primary key |
 | `central_user_id` | integer       | null: false |
 | `foreign_user_id` | integer       | null: false |
+| `accepted`        | boolean       | null: false |
 | `created_at`      | datetime      | null: false |
 | `updated_at`      | datetime      | null: false |
 
