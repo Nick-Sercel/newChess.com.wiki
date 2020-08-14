@@ -28,5 +28,5 @@ The following routes, defined in App, will render components between NavBar and 
   * `GoalForm`
 * `/game`
   * `GameShow`
-* `/friends/new` -- not sure if this is needed
+* `/friends/new` -- potentially will remove while testing
   * `FriendForm`
