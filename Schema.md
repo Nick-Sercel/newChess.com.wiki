@@ -6,7 +6,6 @@
 | `username`        | string        | null: false |
 | `email`           | string        | null: false, indexed: true, unique: true |
 | `elo`             | integer       | null: false |
-| `game_ids`        | string        | null: false |
 | `session_token`   | string        | null: false |
 | `password_digest` | string        | null: false |
 | `created_at`      | datetime      | null: false |
