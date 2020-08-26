@@ -29,10 +29,9 @@ Game should allow for chess logic/game play
 
 Game should have the option to play both black and white (or two players on the same machine) => primarily for testing
 
-## 5. Live chess
-Game should allow for the option of playing with another user across the internet
+## 5. Chess computer
+Add an intelligent chess computer for the player to practice against
 
--- action cable requests for piece movement
 
 ## 6. Friends list (just the list - add/remove)
 Add a friends list to user profile
@@ -45,3 +44,7 @@ Bonus: Friends can message each other
 
 ## 7. Production README
 Read the me
+
+## Bonus: Live chess
+Game should allow for the option of playing with another user across the internet
+-- action cable requests for piece movement
